@@ -1,0 +1,26 @@
+# Gemini 3.8 Flash on the FREE tier (Google AI Studio). Costs $0.
+# FREE QUOTA IS TINY: 5 requests/minute and 20 requests/day per project (measured by
+# others, 2026-09; Google no longer publishes it). A full 1,251-case run would take ~2 months.
+# Use this only for small samples (--limit 20). For full runs use gemini_flash_lite.toml.
+# Needs GEMINI_API_KEY in .env, from a Google project with NO billing account linked.
+# When the daily quota runs out the run stops (nothing is charged); resume the next day with --resume.
+name = "gemini38flash-pairwise-v1"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "gemini"
+model = "gemini-3.8-flash"
+template = "pairwise@v1"
+max_tokens = 8192           # thinking tokens count toward this cap
+thinking_level = "medium"   # this model's default; low | medium | high
+requests_per_minute = 4     # free limit is 5/minute
+max_parse_retries = 2
+
+[runtime]
+concurrency = 2
+allow_paid = false          # free-only lock

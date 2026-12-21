@@ -1,0 +1,142 @@
+{
+  "run_id": "groq-gptoss120b-reference-v1-20261027-230721-b41a02-404d",
+  "name": "groq-gptoss120b-reference-v1",
+  "judge": "groq:openai/gpt-oss-120b",
+  "judge_settings": {
+    "client": {
+      "max_tokens": 2500,
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "reasoning_effort": "low",
+      "seed": 0,
+      "temperature": 0.0
+    },
+    "kind": "llm",
+    "max_parse_retries": 2,
+    "template": "reference@v1",
+    "template_hash": "12a165944d97fab170f13c21257ddd259002139ec81c456de45d18277a9af03e"
+  },
+  "dataset": "mtbench_reference",
+  "mode": "reference",
+  "split": "test",
+  "status": "complete",
+  "created_at": "2026-10-27T23:07:21+00:00",
+  "fingerprint": "b41a02121276665215ee974fe272e95fea82021538471d262c3d123283372804",
+  "coverage": {
+    "cases_in_run": 72,
+    "scored": 72,
+    "statuses": {
+      "ok": 72
+    }
+  },
+  "score_distribution": {
+    "overall": {
+      "1": 4,
+      "2": 48,
+      "3": 4,
+      "8": 4,
+      "9": 4,
+      "10": 8
+    }
+  },
+  "cost": {
+    "marginal_cost_usd": 0.0,
+    "input_tokens": 55789,
+    "output_tokens": 7342,
+    "cached_share": 0.0
+  },
+  "latency": {
+    "fresh_calls": 72,
+    "p50_s": 0.656439270474948,
+    "p95_s": 1.0423143873282243
+  },
+  "pairwise_cases": 134,
+  "derived_scored": 134,
+  "derived_tie_share": 0.4701492537313433,
+  "agreement": {
+    "with_ties": {
+      "n_pairs": 231,
+      "accuracy": {
+        "point": 0.70995670995671,
+        "lo": 0.6175904977375566,
+        "hi": 0.782608695652174,
+        "n": 231,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.5643472386421213,
+        "lo": 0.4285619922055618,
+        "hi": 0.6668219944082013,
+        "n": 231,
+        "n_groups": 6
+      }
+    },
+    "no_ties": {
+      "n_pairs": 105,
+      "accuracy": {
+        "point": 0.9238095238095239,
+        "lo": 0.85,
+        "hi": 1.0,
+        "n": 105,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.8481012658227849,
+        "lo": 0.6986817325800376,
+        "hi": 1.0,
+        "n": 105,
+        "n_groups": 6
+      }
+    }
+  },
+  "human_ceiling": {
+    "with_ties": {
+      "n_pairs": 146,
+      "accuracy": {
+        "point": 0.6917808219178082,
+        "lo": 0.5625,
+        "hi": 0.8372349521203829,
+        "n": 146,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.538623595505618,
+        "lo": 0.3083128726762539,
+        "hi": 0.7498757855458377,
+        "n": 146,
+        "n_groups": 6
+      }
+    },
+    "no_ties": {
+      "n_pairs": 75,
+      "accuracy": {
+        "point": 0.9333333333333333,
+        "lo": 0.851063829787234,
+        "hi": 0.9838773681515617,
+        "n": 75,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.8665005339978641,
+        "lo": 0.6957605985037405,
+        "hi": 0.9677271603128769,
+        "n": 75,
+        "n_groups": 6
+      }
+    }
+  },
+  "win_rate_correlation": {
+    "n_answers": 72,
+    "spearman": {
+      "point": 0.7537829983381715,
+      "lo": 0.6550486978161054,
+      "hi": 0.8290692838962155,
+      "n": 72,
+      "n_groups": 6
+    }
+  },
+  "reference_sources": {
+    "gpt-4": 12,
+    "human": 60
+  }
+}

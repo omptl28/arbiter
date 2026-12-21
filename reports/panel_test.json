@@ -1,0 +1,1127 @@
+{
+  "split": "test",
+  "judges": [
+    "gemini:gemini-3.5-flash-lite",
+    "groq:openai/gpt-oss-120b",
+    "ollama:qwen3.5:9b"
+  ],
+  "n_common": 320,
+  "rows": [
+    {
+      "name": "Gemini",
+      "kind": "single",
+      "members": [
+        "gemini:gemini-3.5-flash-lite"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.7296416938110749,
+        "lo": 0.6786697816847496,
+        "hi": 0.7742982063308742,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.8600405679513184,
+        "lo": 0.8175656407357929,
+        "hi": 0.895719855679702,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.5568194170873499,
+        "lo": 0.4829068715706363,
+        "hi": 0.6221126539635066,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.8742268041237113,
+        "lo": 0.8323568354849388,
+        "hi": 0.910449213078576,
+        "n": 485,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.06875,
+      "list_usd_per_1k": 1.326486875,
+      "calls_per_case": 1,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 2.929551020497456,
+        "p95_s": 34.61523238962984,
+        "mean_s": 11.122011314597875
+      }
+    },
+    {
+      "name": "Groq",
+      "kind": "single",
+      "members": [
+        "groq:openai/gpt-oss-120b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.6938110749185668,
+        "lo": 0.6383639937106917,
+        "hi": 0.7446565304935978,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.8377281947261663,
+        "lo": 0.7910652359078879,
+        "hi": 0.8853403038847117,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.49207075596233385,
+        "lo": 0.4131093438270178,
+        "hi": 0.5660899487932479,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.8463114754098361,
+        "lo": 0.7972700568625866,
+        "hi": 0.8930708185322349,
+        "n": 488,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.03125,
+      "list_usd_per_1k": 0.25877109374999996,
+      "calls_per_case": 1,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 0.8423013540159445,
+        "p95_s": 1.8424690020678105,
+        "mean_s": 0.9668603318526948
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.035830618892508145,
+          "lo": -0.06518962277785807,
+          "hi": -0.008063867856031534,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": -0.02231237322515213,
+          "lo": -0.05566228349671644,
+          "hi": 0.01077820464767615,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Qwen",
+      "kind": "single",
+      "members": [
+        "ollama:qwen3.5:9b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.6970684039087948,
+        "lo": 0.6432335173199649,
+        "hi": 0.7466351962666846,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.845841784989858,
+        "lo": 0.7987009434766547,
+        "hi": 0.8872047905655189,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.4976245777027027,
+        "lo": 0.4235739323504213,
+        "hi": 0.569502322918122,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.8597938144329897,
+        "lo": 0.8154879012322861,
+        "hi": 0.8985280525882182,
+        "n": 485,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.0375,
+      "list_usd_per_1k": 0.0,
+      "calls_per_case": 1,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 9.096190021009534,
+        "p95_s": 20.0857455065343,
+        "mean_s": 11.742638689103478
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.03257328990228013,
+          "lo": -0.06401661439374404,
+          "hi": -0.005144271302729898,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": -0.014198782961460446,
+          "lo": -0.04794583733508568,
+          "hi": 0.017614254572297462,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Gemini + Groq + Qwen",
+      "kind": "panel-majority",
+      "members": [
+        "gemini:gemini-3.5-flash-lite",
+        "groq:openai/gpt-oss-120b",
+        "ollama:qwen3.5:9b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.7198697068403909,
+        "lo": 0.668367131116406,
+        "hi": 0.7659711515400691,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.8640973630831643,
+        "lo": 0.8232929639556146,
+        "hi": 0.8994450613609305,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.5378124781177788,
+        "lo": 0.4646367289550149,
+        "hi": 0.6046733954492807,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.8783505154639175,
+        "lo": 0.8371049884979126,
+        "hi": 0.9132974792920565,
+        "n": 485,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.05,
+      "list_usd_per_1k": 1.5852579687500001,
+      "calls_per_case": 3,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 13.711838354021893,
+        "p95_s": 39.1152900874673,
+        "mean_s": 17.473691278305704
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.009771986970684038,
+          "lo": -0.023609100928151265,
+          "hi": 0.0018190235690235645,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": 0.004056795131845842,
+          "lo": -0.011197732979713906,
+          "hi": 0.01995767349625805,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Gemini + Groq",
+      "kind": "panel-majority",
+      "members": [
+        "gemini:gemini-3.5-flash-lite",
+        "groq:openai/gpt-oss-120b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.7019543973941368,
+        "lo": 0.6439750022563686,
+        "hi": 0.7548657203761397,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.7890466531440162,
+        "lo": 0.7284332412933108,
+        "hi": 0.8464292329349007,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.5288172836607008,
+        "lo": 0.44553637795796097,
+        "hi": 0.6056048509185061,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.9004629629629629,
+        "lo": 0.8622226270672593,
+        "hi": 0.9323467230443975,
+        "n": 432,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.175,
+      "list_usd_per_1k": 1.5852579687500001,
+      "calls_per_case": 2,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 2.929551020497456,
+        "p95_s": 34.61523238962984,
+        "mean_s": 11.131546476838775
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.02768729641693811,
+          "lo": -0.061271987594588635,
+          "hi": 0.001907333632588784,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": -0.07099391480730223,
+          "lo": -0.1125197440087146,
+          "hi": -0.0353194390338917,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Gemini + Qwen",
+      "kind": "panel-majority",
+      "members": [
+        "gemini:gemini-3.5-flash-lite",
+        "ollama:qwen3.5:9b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.7117263843648208,
+        "lo": 0.653708747532801,
+        "hi": 0.7632785913747744,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.7931034482758621,
+        "lo": 0.7313738007900678,
+        "hi": 0.8479915354915355,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.5459168111642676,
+        "lo": 0.4636739594409192,
+        "hi": 0.6184817217506264,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.9114219114219114,
+        "lo": 0.8793499841303071,
+        "hi": 0.93971245681772,
+        "n": 429,
+        "n_groups": 53
+      },
+      "judge_tie_share": 0.190625,
+      "list_usd_per_1k": 1.326486875,
+      "calls_per_case": 2,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 13.711838354021893,
+        "p95_s": 39.1152900874673,
+        "mean_s": 17.473691278305704
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.017915309446254073,
+          "lo": -0.054945999018163966,
+          "hi": 0.015650680640620272,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": -0.06693711967545639,
+          "lo": -0.10766718198484145,
+          "hi": -0.03481540661004121,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Groq + Qwen",
+      "kind": "panel-majority",
+      "members": [
+        "groq:openai/gpt-oss-120b",
+        "ollama:qwen3.5:9b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.6775244299674267,
+        "lo": 0.615898770675783,
+        "hi": 0.7375652144082333,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.7545638945233266,
+        "lo": 0.6782224338763355,
+        "hi": 0.82240741747784,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.49706900759948197,
+        "lo": 0.41016869795006466,
+        "hi": 0.5804934925561899,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.9207920792079208,
+        "lo": 0.8872303998125879,
+        "hi": 0.947664858815427,
+        "n": 404,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.215625,
+      "list_usd_per_1k": 0.25877109374999996,
+      "calls_per_case": 2,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 9.096190021009534,
+        "p95_s": 20.0857455065343,
+        "mean_s": 11.742638689103478
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.05211726384364821,
+          "lo": -0.10092664975368006,
+          "hi": -0.006742291413064131,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": -0.10547667342799188,
+          "lo": -0.16254908785496477,
+          "hi": -0.054165205410821655,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    },
+    {
+      "name": "Gemini + Groq + Qwen (confidence-weighted)",
+      "kind": "panel-confidence",
+      "members": [
+        "gemini:gemini-3.5-flash-lite",
+        "groq:openai/gpt-oss-120b",
+        "ollama:qwen3.5:9b"
+      ],
+      "n_cases": 320,
+      "with_ties": {
+        "point": 0.7166123778501629,
+        "lo": 0.6623272634838471,
+        "hi": 0.763285738787411,
+        "n": 614,
+        "n_groups": 56,
+        "n_votes": 614
+      },
+      "expert_decided": {
+        "point": 0.8640973630831643,
+        "lo": 0.8232929639556146,
+        "hi": 0.8994450613609305,
+        "n": 493,
+        "n_groups": 54,
+        "n_votes": 493
+      },
+      "kappa_with_ties": {
+        "point": 0.5318768567447485,
+        "lo": 0.45632651703698207,
+        "hi": 0.598889923374598,
+        "n": 614,
+        "n_groups": 56
+      },
+      "no_ties_week2": {
+        "point": 0.8783505154639175,
+        "lo": 0.8371049884979126,
+        "hi": 0.9132974792920565,
+        "n": 485,
+        "n_groups": 54
+      },
+      "judge_tie_share": 0.046875,
+      "list_usd_per_1k": 1.5852579687500001,
+      "calls_per_case": 3,
+      "latency": {
+        "n_fresh": 320,
+        "p50_s": 13.711838354021893,
+        "p95_s": 39.1152900874673,
+        "mean_s": 17.473691278305704
+      },
+      "vs_best": {
+        "with_ties": {
+          "point": -0.013029315960912053,
+          "lo": -0.03020679734292672,
+          "hi": 0.0015626839678178955,
+          "n": 614,
+          "n_groups": 56,
+          "n_votes": 614
+        },
+        "expert_decided": {
+          "point": 0.004056795131845842,
+          "lo": -0.011197732979713906,
+          "hi": 0.01995767349625805,
+          "n": 493,
+          "n_groups": 54,
+          "n_votes": 493
+        }
+      }
+    }
+  ],
+  "best_single": "Gemini",
+  "unanimity": {
+    "share_unanimous": 0.746875,
+    "n_unanimous": 239,
+    "accuracy_unanimous": {
+      "point": 0.8043478260869565,
+      "lo": 0.7522517495173745,
+      "hi": 0.8469423684966945,
+      "n": 460,
+      "n_groups": 55,
+      "n_votes": 460
+    },
+    "accuracy_split": {
+      "point": 0.4675324675324675,
+      "lo": 0.38620362287210824,
+      "hi": 0.5459778929553628,
+      "n": 154,
+      "n_groups": 41,
+      "n_votes": 154
+    },
+    "auroc_agreement_share": 0.6566610544038725
+  },
+  "self_panels": [
+    {
+      "judge": "gemini:gemini-3.5-flash-lite",
+      "n_cases": 50,
+      "single": {
+        "name": "Gemini",
+        "kind": "single",
+        "members": [
+          "gemini:gemini-3.5-flash-lite"
+        ],
+        "n_cases": 50,
+        "with_ties": {
+          "point": 0.851063829787234,
+          "lo": 0.7738095238095238,
+          "hi": 0.9157894736842105,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": 0.926829268292683,
+          "lo": 0.8666463414634147,
+          "hi": 0.9759036144578314,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        },
+        "kappa_with_ties": {
+          "point": 0.7439190503989103,
+          "lo": 0.6088762285437431,
+          "hi": 0.849466800191519,
+          "n": 94,
+          "n_groups": 30
+        },
+        "no_ties_week2": {
+          "point": 0.9382716049382716,
+          "lo": 0.8840398550724639,
+          "hi": 0.9848484848484849,
+          "n": 81,
+          "n_groups": 27
+        },
+        "judge_tie_share": 0.08,
+        "list_usd_per_1k": 1.180776,
+        "calls_per_case": 1,
+        "latency": {
+          "n_fresh": 50,
+          "p50_s": 1.4867118539987132,
+          "p95_s": 3.426364809904771,
+          "mean_s": 1.8214770199009218
+        }
+      },
+      "two_orders": {
+        "name": "Gemini, both orders",
+        "kind": "two-order",
+        "members": [
+          "gemini:gemini-3.5-flash-lite",
+          "gemini:gemini-3.5-flash-lite"
+        ],
+        "n_cases": 50,
+        "with_ties": {
+          "point": 0.851063829787234,
+          "lo": 0.7738095238095238,
+          "hi": 0.9157894736842105,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": 0.926829268292683,
+          "lo": 0.8666463414634147,
+          "hi": 0.9759036144578314,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        },
+        "kappa_with_ties": {
+          "point": 0.7439190503989103,
+          "lo": 0.6088762285437431,
+          "hi": 0.849466800191519,
+          "n": 94,
+          "n_groups": 30
+        },
+        "no_ties_week2": {
+          "point": 0.9382716049382716,
+          "lo": 0.8840398550724639,
+          "hi": 0.9848484848484849,
+          "n": 81,
+          "n_groups": 27
+        },
+        "judge_tie_share": 0.08,
+        "list_usd_per_1k": 2.41585,
+        "calls_per_case": 2,
+        "latency": {
+          "n_fresh": 50,
+          "p50_s": 1.645350041493657,
+          "p95_s": 3.7545430999933154,
+          "mean_s": 2.103207110821968
+        }
+      },
+      "diff": {
+        "with_ties": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        }
+      }
+    },
+    {
+      "judge": "groq:openai/gpt-oss-120b",
+      "n_cases": 50,
+      "single": {
+        "name": "Groq",
+        "kind": "single",
+        "members": [
+          "groq:openai/gpt-oss-120b"
+        ],
+        "n_cases": 50,
+        "with_ties": {
+          "point": 0.7872340425531915,
+          "lo": 0.671622898167391,
+          "hi": 0.8765635918937804,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": 0.8780487804878049,
+          "lo": 0.7710843373493976,
+          "hi": 0.9512195121951219,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        },
+        "kappa_with_ties": {
+          "point": 0.6288252714708786,
+          "lo": 0.4285261569416499,
+          "hi": 0.7733314246228076,
+          "n": 94,
+          "n_groups": 30
+        },
+        "no_ties_week2": {
+          "point": 0.8888888888888888,
+          "lo": 0.7846022727272727,
+          "hi": 0.9625115740740741,
+          "n": 81,
+          "n_groups": 27
+        },
+        "judge_tie_share": 0.04,
+        "list_usd_per_1k": 0.256686,
+        "calls_per_case": 1,
+        "latency": {
+          "n_fresh": 50,
+          "p50_s": 0.8006473534915131,
+          "p95_s": 1.3592258160060735,
+          "mean_s": 0.8846830265806056
+        }
+      },
+      "two_orders": {
+        "name": "Groq, both orders",
+        "kind": "two-order",
+        "members": [
+          "groq:openai/gpt-oss-120b",
+          "groq:openai/gpt-oss-120b"
+        ],
+        "n_cases": 50,
+        "with_ties": {
+          "point": 0.7872340425531915,
+          "lo": 0.6760380464605816,
+          "hi": 0.8734269386751874,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": 0.8658536585365854,
+          "lo": 0.7611940298507462,
+          "hi": 0.9431818181818182,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        },
+        "kappa_with_ties": {
+          "point": 0.642245480494767,
+          "lo": 0.4616516160407003,
+          "hi": 0.7702665894901322,
+          "n": 94,
+          "n_groups": 30
+        },
+        "no_ties_week2": {
+          "point": 0.9342105263157895,
+          "lo": 0.874955985915493,
+          "hi": 0.9848541383989144,
+          "n": 76,
+          "n_groups": 24
+        },
+        "judge_tie_share": 0.12,
+        "list_usd_per_1k": 0.5133840000000001,
+        "calls_per_case": 2,
+        "latency": {
+          "n_fresh": 50,
+          "p50_s": 1.0836693955061492,
+          "p95_s": 1.997253016599279,
+          "mean_s": 1.1790449374803575
+        }
+      },
+      "diff": {
+        "with_ties": {
+          "point": 0.0,
+          "lo": -0.031578947368421054,
+          "hi": 0.03125,
+          "n": 94,
+          "n_groups": 30,
+          "n_votes": 94
+        },
+        "expert_decided": {
+          "point": -0.012195121951219513,
+          "lo": -0.04285714285714286,
+          "hi": 0.0,
+          "n": 82,
+          "n_groups": 27,
+          "n_votes": 82
+        }
+      }
+    },
+    {
+      "judge": "ollama:qwen3.5:9b",
+      "n_cases": 1250,
+      "single": {
+        "name": "Qwen",
+        "kind": "single",
+        "members": [
+          "ollama:qwen3.5:9b"
+        ],
+        "n_cases": 1250,
+        "with_ties": {
+          "point": 0.6311965811965812,
+          "lo": 0.5886542698702638,
+          "hi": 0.6687958918730698,
+          "n": 2340,
+          "n_groups": 56,
+          "n_votes": 2340
+        },
+        "expert_decided": {
+          "point": 0.7904919845218352,
+          "lo": 0.7611655620162285,
+          "hi": 0.8207155092696764,
+          "n": 1809,
+          "n_groups": 56,
+          "n_votes": 1809
+        },
+        "kappa_with_ties": {
+          "point": 0.40351489706347565,
+          "lo": 0.3512378364917276,
+          "hi": 0.45426527371069575,
+          "n": 2340,
+          "n_groups": 56
+        },
+        "no_ties_week2": {
+          "point": 0.802019068984857,
+          "lo": 0.7726245223730437,
+          "hi": 0.8320589452052194,
+          "n": 1783,
+          "n_groups": 56
+        },
+        "judge_tie_share": 0.032,
+        "list_usd_per_1k": 0.0,
+        "calls_per_case": 1,
+        "latency": {
+          "n_fresh": 1246,
+          "p50_s": 9.043970458500553,
+          "p95_s": 19.64067685426562,
+          "mean_s": 11.1959861775747
+        }
+      },
+      "two_orders": {
+        "name": "Qwen, both orders",
+        "kind": "two-order",
+        "members": [
+          "ollama:qwen3.5:9b",
+          "ollama:qwen3.5:9b"
+        ],
+        "n_cases": 1250,
+        "with_ties": {
+          "point": 0.6247863247863248,
+          "lo": 0.5909361696466582,
+          "hi": 0.6585285768380399,
+          "n": 2340,
+          "n_groups": 56,
+          "n_votes": 2340
+        },
+        "expert_decided": {
+          "point": 0.6843559977888336,
+          "lo": 0.6417751881431424,
+          "hi": 0.7277596150724073,
+          "n": 1809,
+          "n_groups": 56,
+          "n_votes": 1809
+        },
+        "kappa_with_ties": {
+          "point": 0.4264484930914865,
+          "lo": 0.3783223130882046,
+          "hi": 0.4718858255767812,
+          "n": 2340,
+          "n_groups": 56
+        },
+        "no_ties_week2": {
+          "point": 0.862116991643454,
+          "lo": 0.8364793484124179,
+          "hi": 0.8868242393577415,
+          "n": 1436,
+          "n_groups": 56
+        },
+        "judge_tie_share": 0.2512,
+        "list_usd_per_1k": 0.0,
+        "calls_per_case": 2,
+        "latency": {
+          "n_fresh": 1232,
+          "p50_s": 9.554308645994752,
+          "p95_s": 22.33230104534596,
+          "mean_s": 12.795509629763457
+        }
+      },
+      "diff": {
+        "with_ties": {
+          "point": -0.00641025641025641,
+          "lo": -0.03149402705369201,
+          "hi": 0.024191997946336443,
+          "n": 2340,
+          "n_groups": 56,
+          "n_votes": 2340
+        },
+        "expert_decided": {
+          "point": -0.10613598673300166,
+          "lo": -0.13098124847489415,
+          "hi": -0.0833250988142293,
+          "n": 1809,
+          "n_groups": 56,
+          "n_votes": 1809
+        }
+      }
+    }
+  ],
+  "score_panels": {
+    "helpsteer2": {
+      "n": 60,
+      "judges": [
+        "Gemini",
+        "Groq",
+        "Qwen"
+      ],
+      "criteria": [
+        {
+          "criterion": "helpfulness",
+          "rho": {
+            "Gemini": 0.431493709775347,
+            "Groq": 0.4579258434609341,
+            "Qwen": 0.4061411865181952,
+            "Mean of judges": 0.4835498587884669
+          },
+          "best_single": "Groq",
+          "mean_minus_best": {
+            "point": 0.02562401532753278,
+            "lo": -0.0960923061145171,
+            "hi": 0.11645547939876935,
+            "n": 60,
+            "n_groups": 30
+          }
+        },
+        {
+          "criterion": "correctness",
+          "rho": {
+            "Gemini": 0.522962258868051,
+            "Groq": 0.16950834224747902,
+            "Qwen": 0.4623964646352094,
+            "Mean of judges": 0.4479968705240374
+          },
+          "best_single": "Gemini",
+          "mean_minus_best": {
+            "point": -0.07496538834401362,
+            "lo": -0.20366226032318444,
+            "hi": 0.03642916638294812,
+            "n": 60,
+            "n_groups": 30
+          }
+        },
+        {
+          "criterion": "coherence",
+          "rho": {
+            "Gemini": 0.6116160680415704,
+            "Groq": 0.5067905372142799,
+            "Qwen": 0.491338976152086,
+            "Mean of judges": 0.5848238506536791
+          },
+          "best_single": "Gemini",
+          "mean_minus_best": {
+            "point": -0.02679221738789128,
+            "lo": -0.182935881088601,
+            "hi": 0.16422712273611623,
+            "n": 60,
+            "n_groups": 30
+          }
+        },
+        {
+          "criterion": "complexity",
+          "rho": {
+            "Gemini": 0.15409044530304217,
+            "Groq": 0.16292902923834465,
+            "Qwen": 0.13368536835384126,
+            "Mean of judges": 0.21798587267667577
+          },
+          "best_single": "Groq",
+          "mean_minus_best": {
+            "point": 0.055056843438331116,
+            "lo": -0.17195967856644442,
+            "hi": 0.2638598004846622,
+            "n": 60,
+            "n_groups": 30
+          }
+        },
+        {
+          "criterion": "verbosity",
+          "rho": {
+            "Gemini": 0.49639724299018173,
+            "Groq": 0.6773196083164198,
+            "Qwen": 0.46268334531074506,
+            "Mean of judges": 0.6709417938191816
+          },
+          "best_single": "Groq",
+          "mean_minus_best": {
+            "point": -0.006377814497238177,
+            "lo": -0.08018659852861276,
+            "hi": 0.06628710571504255,
+            "n": 60,
+            "n_groups": 30
+          }
+        }
+      ]
+    },
+    "mtbench_reference": {
+      "n_answers": 72,
+      "n_pairs": 134,
+      "accuracy_with_ties": {
+        "Qwen": {
+          "point": 0.6666666666666666,
+          "lo": 0.5720524017467249,
+          "hi": 0.7396694214876033,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Gemini": {
+          "point": 0.6147186147186147,
+          "lo": 0.5458715596330275,
+          "hi": 0.6880733944954128,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Groq": {
+          "point": 0.70995670995671,
+          "lo": 0.6175904977375566,
+          "hi": 0.782608695652174,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Mean of judges": {
+          "point": 0.645021645021645,
+          "lo": 0.5648148148148148,
+          "hi": 0.7238095238095238,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        }
+      },
+      "best_single": "Groq",
+      "mean_minus_best": {
+        "point": -0.06493506493506493,
+        "lo": -0.18421052631578946,
+        "hi": 0.06726457399103139,
+        "n": 231,
+        "n_groups": 6,
+        "n_votes": 231
+      }
+    },
+    "mtbench_single": {
+      "n_answers": 72,
+      "n_pairs": 134,
+      "accuracy_with_ties": {
+        "Gemini": {
+          "point": 0.658008658008658,
+          "lo": 0.6045454545454545,
+          "hi": 0.7136563876651982,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Groq": {
+          "point": 0.5930735930735931,
+          "lo": 0.5078125,
+          "hi": 0.6792452830188679,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Qwen": {
+          "point": 0.4935064935064935,
+          "lo": 0.4251968503937008,
+          "hi": 0.5770925110132159,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        },
+        "Mean of judges": {
+          "point": 0.6103896103896104,
+          "lo": 0.5309734513274337,
+          "hi": 0.6854838709677419,
+          "n": 231,
+          "n_groups": 6,
+          "n_votes": 231
+        }
+      },
+      "best_single": "Gemini",
+      "mean_minus_best": {
+        "point": -0.047619047619047616,
+        "lo": -0.08906882591093117,
+        "hi": -0.01673121477229506,
+        "n": 231,
+        "n_groups": 6,
+        "n_votes": 231
+      }
+    }
+  },
+  "prices": {
+    "as_of": "2026-10-29",
+    "table": {
+      "gemini:gemini-3.5-flash-lite": [
+        0.3,
+        2.5,
+        "ai.google.dev/gemini-api/docs/pricing (Standard paid tier; page updated 2026-10-28)"
+      ],
+      "groq:openai/gpt-oss-120b": [
+        0.15,
+        0.6,
+        "Groq on-demand rate as listed by third-party trackers (e.g. morphllm.com/groq-pricing, 2026-10); groq.com/pricing did not render the 120B row"
+      ]
+    }
+  },
+  "spend": {
+    "ollama:qwen3.5:9b": {
+      "runs": 29,
+      "fresh_calls": 5478,
+      "input_tokens": 5824745,
+      "output_tokens": 699636,
+      "recorded_usd": 0.0,
+      "list_usd": 0.0
+    },
+    "gemini:gemini-3.5-flash-lite": {
+      "runs": 37,
+      "fresh_calls": 903,
+      "input_tokens": 919828,
+      "output_tokens": 332628,
+      "recorded_usd": 0.0,
+      "list_usd": 1.1075184
+    },
+    "groq:openai/gpt-oss-120b": {
+      "runs": 39,
+      "fresh_calls": 623,
+      "input_tokens": 598790,
+      "output_tokens": 97094,
+      "recorded_usd": 0.0,
+      "list_usd": 0.14807489999999998
+    }
+  }
+}

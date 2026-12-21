@@ -1,0 +1,21 @@
+# Week 4: reference@v1 on mtbench_reference, Gemini 3.5 Flash-Lite (free tier). Run with --groups to sample whole questions.
+name = "gemini35flashlite-reference-v1"
+
+[dataset]
+name = "mtbench_reference"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "gemini"
+model = "gemini-3.5-flash-lite"
+template = "reference@v1"
+max_tokens = 8192
+thinking_level = "low"
+requests_per_minute = 12    # free limit is 15/minute
+max_parse_retries = 2
+
+[runtime]
+concurrency = 2
+allow_paid = false

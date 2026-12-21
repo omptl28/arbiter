@@ -1,0 +1,22 @@
+# Week 4: single@v1 on mtbench_reference, gpt-oss-120b on Groq's free plan. Run with --groups to sample whole questions.
+name = "groq-gptoss120b-single-v1"
+
+[dataset]
+name = "mtbench_reference"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "groq"
+model = "openai/gpt-oss-120b"
+template = "single@v1"
+max_tokens = 2500
+reasoning_effort = "low"
+seed = 0
+requests_per_minute = 4    # stays under 8,000 tokens/minute
+max_parse_retries = 2
+
+[runtime]
+concurrency = 1
+allow_paid = false

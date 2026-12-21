@@ -1,0 +1,24 @@
+# Local judge: Qwen 3.5 9B via Ollama. Free, no key, no limits.
+# Install Ollama from https://ollama.com/download. Start it with ./scripts/start_ollama.sh
+# One-time model download: ollama pull qwen3.5:9b
+name = "ollama-qwen35-9b-pairwise-v1"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "ollama"
+model = "qwen3.5:9b"
+template = "pairwise@v1"
+max_tokens = 2048          # num_predict
+num_ctx = 10240            # fits the longest MT-Bench prompt + a repair turn + the reply
+think = false              # thinking is much slower on a laptop; set true to compare
+seed = 0
+max_parse_retries = 2
+
+[runtime]
+concurrency = 1            # one model on one laptop: run cases one at a time
+allow_paid = false

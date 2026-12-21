@@ -1,0 +1,25 @@
+# Gemini 3.5 Flash-Lite on the FREE tier. Costs $0. THE MAIN GEMINI JUDGE.
+# Free quota: 15 requests/minute, 500 requests/day per project (measured by others,
+# 2026-09). The full 1,251-case test split takes about 3 days of quota; the run stops
+# when the day's quota is used up and continues with --resume after midnight Pacific.
+# Needs GEMINI_API_KEY in .env, from a Google project with NO billing account linked.
+name = "gemini35flashlite-pairwise-v1"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "gemini"
+model = "gemini-3.5-flash-lite"
+template = "pairwise@v1"
+max_tokens = 8192
+thinking_level = "low"      # model default is minimal; low gives it a little room to reason
+requests_per_minute = 12    # free limit is 15/minute
+max_parse_retries = 2
+
+[runtime]
+concurrency = 2
+allow_paid = false

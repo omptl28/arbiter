@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" role="img" aria-label="Agreement vs cost: 320 MT-Bench test cases" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<style>
+svg{--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--grid:#e6e5e1;--s0:#2a78d6;--s1:#eb6834;--s2:#1baf7a;}
+@media (prefers-color-scheme: dark){svg{--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--muted:#8f8e88;--grid:#33332f;--s0:#3987e5;--s1:#d95926;--s2:#199e70;}}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)} .m{fill:var(--muted)} .g{stroke:var(--grid)}
+</style>
+<rect width="680" height="440" fill="var(--surface)"/>
+<text x="64" y="24" class="t" font-size="16" font-weight="600">Agreement vs cost: 320 MT-Bench test cases</text>
+<text x="64" y="42" class="t2" font-size="12">With ties; list-price equivalent per 1,000 judgments (all runs were free)</text>
+<line x1="64.0" y1="56" x2="64.0" y2="370" class="g" stroke-width="1"/>
+<text x="64.0" y="386" class="m" font-size="11" text-anchor="middle">$0.00</text>
+<line x1="153.2" y1="56" x2="153.2" y2="370" class="g" stroke-width="1"/>
+<text x="153.2" y="386" class="m" font-size="11" text-anchor="middle">$0.40</text>
+<line x1="242.4" y1="56" x2="242.4" y2="370" class="g" stroke-width="1"/>
+<text x="242.4" y="386" class="m" font-size="11" text-anchor="middle">$0.80</text>
+<line x1="331.6" y1="56" x2="331.6" y2="370" class="g" stroke-width="1"/>
+<text x="331.6" y="386" class="m" font-size="11" text-anchor="middle">$1.20</text>
+<line x1="420.8" y1="56" x2="420.8" y2="370" class="g" stroke-width="1"/>
+<text x="420.8" y="386" class="m" font-size="11" text-anchor="middle">$1.60</text>
+<line x1="510.0" y1="56" x2="510.0" y2="370" class="g" stroke-width="1"/>
+<text x="510.0" y="386" class="m" font-size="11" text-anchor="middle">$2.00</text>
+<line x1="64" y1="370.0" x2="510" y2="370.0" class="g" stroke-width="1"/>
+<text x="56" y="374.0" class="m" font-size="11" text-anchor="end">60%</text>
+<line x1="64" y1="291.5" x2="510" y2="291.5" class="g" stroke-width="1"/>
+<text x="56" y="295.5" class="m" font-size="11" text-anchor="end">65%</text>
+<line x1="64" y1="213.0" x2="510" y2="213.0" class="g" stroke-width="1"/>
+<text x="56" y="217.0" class="m" font-size="11" text-anchor="end">70%</text>
+<line x1="64" y1="134.5" x2="510" y2="134.5" class="g" stroke-width="1"/>
+<text x="56" y="138.5" class="m" font-size="11" text-anchor="end">75%</text>
+<line x1="64" y1="56.0" x2="510" y2="56.0" class="g" stroke-width="1"/>
+<text x="56" y="60.0" class="m" font-size="11" text-anchor="end">80%</text>
+<text x="287.0" y="404" class="t2" font-size="12" text-anchor="middle">List-price equivalent per 1,000 judgments (USD; nothing was charged)</text>
+<text transform="translate(18 213.0) rotate(-90)" class="t2" font-size="12" text-anchor="middle">Share of expert votes matched</text>
+<g><title>Gemini: 73.0% [67.9, 77.4], $1.326 per 1,000 judgments</title><line x1="359.8" y1="246.5" x2="359.8" y2="96.4" stroke="var(--s0)" stroke-width="2" stroke-opacity="0.45"/><circle cx="359.8" cy="166.5" r="10" fill="transparent"/><circle cx="359.8" cy="166.5" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="369.8" y="170.5" class="t" font-size="11">Gemini</text>
+<g><title>Gemini + Groq + Qwen: 72.0% [66.8, 76.6], $1.585 per 1,000 judgments</title><line x1="417.5" y1="262.7" x2="417.5" y2="109.4" stroke="var(--s1)" stroke-width="2" stroke-opacity="0.45"/><circle cx="417.5" cy="181.8" r="10" fill="transparent"/><circle cx="417.5" cy="181.8" r="5" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="427.5" y="185.8" class="t" font-size="11">Gemini + Groq + Qwen</text>
+<g><title>Gemini + Qwen: 71.2% [65.4, 76.3], $1.326 per 1,000 judgments</title><line x1="359.8" y1="285.7" x2="359.8" y2="113.7" stroke="var(--s1)" stroke-width="2" stroke-opacity="0.45"/><circle cx="359.8" cy="194.6" r="10" fill="transparent"/><circle cx="359.8" cy="194.6" r="5" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="349.8" y="199.8" class="t" font-size="11" text-anchor="end">Gemini + Qwen</text>
+<g><title>Gemini + Groq: 70.2% [64.4, 75.5], $1.585 per 1,000 judgments</title><line x1="417.5" y1="301.0" x2="417.5" y2="126.9" stroke="var(--s1)" stroke-width="2" stroke-opacity="0.45"/><circle cx="417.5" cy="209.9" r="10" fill="transparent"/><circle cx="417.5" cy="209.9" r="5" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="427.5" y="213.9" class="t" font-size="11">Gemini + Groq</text>
+<g><title>Qwen: 69.7% [64.3, 74.7], $0.000 per 1,000 judgments</title><line x1="64.0" y1="302.1" x2="64.0" y2="139.8" stroke="var(--s0)" stroke-width="2" stroke-opacity="0.45"/><circle cx="64.0" cy="217.6" r="10" fill="transparent"/><circle cx="64.0" cy="217.6" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="74.0" y="221.6" class="t" font-size="11">Qwen</text>
+<g><title>Groq: 69.4% [63.8, 74.5], $0.259 per 1,000 judgments</title><line x1="121.7" y1="309.8" x2="121.7" y2="142.9" stroke="var(--s0)" stroke-width="2" stroke-opacity="0.45"/><circle cx="121.7" cy="222.7" r="10" fill="transparent"/><circle cx="121.7" cy="222.7" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="131.7" y="235.6" class="t" font-size="11">Groq</text>
+<g><title>Groq + Qwen: 67.8% [61.6, 73.8], $0.259 per 1,000 judgments</title><line x1="121.7" y1="345.0" x2="121.7" y2="154.0" stroke="var(--s1)" stroke-width="2" stroke-opacity="0.45"/><circle cx="121.7" cy="248.3" r="10" fill="transparent"/><circle cx="121.7" cy="248.3" r="5" fill="var(--s1)" stroke="var(--surface)" stroke-width="2"/></g>
+<text x="131.7" y="252.3" class="t" font-size="11">Groq + Qwen</text>
+<circle cx="534" cy="64" r="5" fill="var(--s0)"/>
+<text x="546" y="68" class="t2" font-size="12">Single judge</text>
+<circle cx="534" cy="84" r="5" fill="var(--s1)"/>
+<text x="546" y="88" class="t2" font-size="12">Panel (majority vote)</text>
+<text x="64" y="428" class="m" font-size="11">Bars: 95% cluster-bootstrap CI. Up and to the left is better.</text>
+</svg>

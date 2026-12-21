@@ -1,0 +1,656 @@
+{
+  "entries": [
+    {
+      "label": "Qwen pairwise, full test split",
+      "week": 1,
+      "config": "configs/ollama_qwen35_9b.toml",
+      "args": {},
+      "run_id": "ollama-qwen35-9b-pairwise-v1-20261221-051624-3c9297-f709",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1250,
+        "parse_failed": 1
+      },
+      "cache_hits": 1302,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.17,
+      "original_run": "ollama-qwen35-9b-pairwise-v1-20261026-203811-3c9297-d0ca",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen position probe, full split",
+      "week": 3,
+      "config": "configs/ollama_qwen35_9b.toml",
+      "args": {
+        "probe": "position"
+      },
+      "run_id": "ollama-qwen35-9b-pairwise-v1+position-20261221-051624-9bdcf6-b6f4",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 1314,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.15,
+      "original_run": "ollama-qwen35-9b-pairwise-v1+position-20261027-050648-9bdcf6-bf6b",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen verbosity probe, full split",
+      "week": 3,
+      "config": "configs/ollama_qwen35_9b.toml",
+      "args": {
+        "probe": "verbosity"
+      },
+      "run_id": "ollama-qwen35-9b-pairwise-v1+verbosity-20261221-051625-8aeaef-38ce",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 1291,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.16,
+      "original_run": "ollama-qwen35-9b-pairwise-v1+verbosity-20261027-085533-8aeaef-443d",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen pairwise, 50-case sample",
+      "week": 1,
+      "config": "configs/ollama_qwen35_9b.toml",
+      "args": {
+        "limit": 50
+      },
+      "run_id": "ollama-qwen35-9b-pairwise-v1-20261221-051625-568083-9a4a",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 51,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "ollama-qwen35-9b-pairwise-v1-20261026-200542-568083-09de",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen reference-based",
+      "week": 4,
+      "config": "configs/ollama_qwen35_9b_reference.toml",
+      "args": {},
+      "run_id": "ollama-qwen35-9b-reference-v1-20261221-051625-c7b5cf-ee52",
+      "status": "complete",
+      "cases": 252,
+      "statuses": {
+        "ok": 252
+      },
+      "cache_hits": 252,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.1,
+      "original_run": "ollama-qwen35-9b-reference-v1-20261027-223624-c7b5cf-1ecb",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 252,
+        "identical": 252,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen single answer",
+      "week": 4,
+      "config": "configs/ollama_qwen35_9b_single.toml",
+      "args": {},
+      "run_id": "ollama-qwen35-9b-single-v1-20261221-051625-44e447-038b",
+      "status": "complete",
+      "cases": 672,
+      "statuses": {
+        "ok": 672
+      },
+      "cache_hits": 710,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.14,
+      "original_run": "ollama-qwen35-9b-single-v1-20261027-232903-44e447-2a95",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 672,
+        "identical": 672,
+        "different": 0
+      }
+    },
+    {
+      "label": "Qwen HelpSteer2 rubric",
+      "week": 4,
+      "config": "configs/ollama_qwen35_9b_pointwise.toml",
+      "args": {},
+      "run_id": "ollama-qwen35-9b-pointwise-v1-20261221-051625-9aee91-9a2d",
+      "status": "complete",
+      "cases": 816,
+      "statuses": {
+        "ok": 792,
+        "parse_failed": 24
+      },
+      "cache_hits": 900,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.1,
+      "original_run": "ollama-qwen35-9b-pointwise-v1-20261028-004718-9aee91-e8d5",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 816,
+        "identical": 816,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini pairwise, 50-case sample",
+      "week": 1,
+      "config": "configs/gemini_flash_lite.toml",
+      "args": {
+        "limit": 50
+      },
+      "run_id": "gemini35flashlite-pairwise-v1-20261221-051625-e418f3-4c67",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 54,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "gemini35flashlite-pairwise-v1-20261027-044813-e418f3-cc01",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini pairwise, 600-case sample",
+      "week": 6,
+      "config": "configs/gemini_flash_lite.toml",
+      "args": {
+        "limit": 600
+      },
+      "run_id": "gemini35flashlite-pairwise-v1-20261221-051625-caabd8-0947",
+      "status": "complete",
+      "cases": 600,
+      "statuses": {
+        "ok": 600
+      },
+      "cache_hits": 625,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.1,
+      "original_run": "gemini35flashlite-pairwise-v1-20261030-194034-caabd8-2381",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 600,
+        "identical": 600,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini position probe, 50 cases",
+      "week": 3,
+      "config": "configs/gemini_flash_lite.toml",
+      "args": {
+        "limit": 50,
+        "probe": "position"
+      },
+      "run_id": "gemini35flashlite-pairwise-v1+position-20261221-051625-693fad-2eab",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 52,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "gemini35flashlite-pairwise-v1+position-20261027-050745-693fad-67fe",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini verbosity probe, 50 cases",
+      "week": 3,
+      "config": "configs/gemini_flash_lite.toml",
+      "args": {
+        "limit": 50,
+        "probe": "verbosity"
+      },
+      "run_id": "gemini35flashlite-pairwise-v1+verbosity-20261221-051626-c37343-fc69",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 51,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "gemini35flashlite-pairwise-v1+verbosity-20261027-051204-c37343-0891",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini reference-based, 6 questions",
+      "week": 4,
+      "config": "configs/gemini_flash_lite_reference.toml",
+      "args": {
+        "groups": 6
+      },
+      "run_id": "gemini35flashlite-reference-v1-20261221-051626-106c29-b141",
+      "status": "complete",
+      "cases": 72,
+      "statuses": {
+        "ok": 72
+      },
+      "cache_hits": 76,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.07,
+      "original_run": "gemini35flashlite-reference-v1-20261027-230721-106c29-3ddd",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 72,
+        "identical": 72,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini single answer, 6 questions",
+      "week": 4,
+      "config": "configs/gemini_flash_lite_single.toml",
+      "args": {
+        "groups": 6
+      },
+      "run_id": "gemini35flashlite-single-v1-20261221-051626-33d3b5-65df",
+      "status": "complete",
+      "cases": 72,
+      "statuses": {
+        "ok": 72
+      },
+      "cache_hits": 77,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.07,
+      "original_run": "gemini35flashlite-single-v1-20261027-231337-33d3b5-7032",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 72,
+        "identical": 72,
+        "different": 0
+      }
+    },
+    {
+      "label": "Gemini HelpSteer2 rubric, 30 prompts",
+      "week": 4,
+      "config": "configs/gemini_flash_lite_pointwise.toml",
+      "args": {
+        "groups": 30
+      },
+      "run_id": "gemini35flashlite-pointwise-v1-20261221-051626-b1dc46-4c73",
+      "status": "complete",
+      "cases": 60,
+      "statuses": {
+        "ok": 60
+      },
+      "cache_hits": 61,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.04,
+      "original_run": "gemini35flashlite-pointwise-v1-20261027-231959-b1dc46-e9ae",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 60,
+        "identical": 60,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq pairwise, 50-case sample",
+      "week": 1,
+      "config": "configs/groq_gptoss120b.toml",
+      "args": {
+        "limit": 50
+      },
+      "run_id": "groq-gptoss120b-pairwise-v1-20261221-051626-11db3d-6a65",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 50,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.1,
+      "original_run": "groq-gptoss120b-pairwise-v1-20261027-044813-11db3d-ad11",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq pairwise, 320-case sample",
+      "week": 6,
+      "config": "configs/groq_gptoss120b.toml",
+      "args": {
+        "limit": 320
+      },
+      "run_id": "groq-gptoss120b-pairwise-v1-20261221-051626-204bfe-cd39",
+      "status": "complete",
+      "cases": 320,
+      "statuses": {
+        "ok": 320
+      },
+      "cache_hits": 320,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.09,
+      "original_run": "groq-gptoss120b-pairwise-v1-20261030-194034-204bfe-1b25",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 320,
+        "identical": 320,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq position probe, 50 cases",
+      "week": 3,
+      "config": "configs/groq_gptoss120b.toml",
+      "args": {
+        "limit": 50,
+        "probe": "position"
+      },
+      "run_id": "groq-gptoss120b-pairwise-v1+position-20261221-051626-4907f6-390b",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 50,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "groq-gptoss120b-pairwise-v1+position-20261027-050745-4907f6-79c3",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq verbosity probe, 50 cases",
+      "week": 3,
+      "config": "configs/groq_gptoss120b.toml",
+      "args": {
+        "limit": 50,
+        "probe": "verbosity"
+      },
+      "run_id": "groq-gptoss120b-pairwise-v1+verbosity-20261221-051626-e906e7-df82",
+      "status": "complete",
+      "cases": 50,
+      "statuses": {
+        "ok": 50
+      },
+      "cache_hits": 50,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.05,
+      "original_run": "groq-gptoss120b-pairwise-v1+verbosity-20261027-052812-e906e7-616d",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 50,
+        "identical": 50,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq reference-based, 6 questions",
+      "week": 4,
+      "config": "configs/groq_gptoss120b_reference.toml",
+      "args": {
+        "groups": 6
+      },
+      "run_id": "groq-gptoss120b-reference-v1-20261221-051626-b41a02-2ad8",
+      "status": "complete",
+      "cases": 72,
+      "statuses": {
+        "ok": 72
+      },
+      "cache_hits": 72,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.06,
+      "original_run": "groq-gptoss120b-reference-v1-20261027-230721-b41a02-404d",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 72,
+        "identical": 72,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq single answer, 6 questions",
+      "week": 4,
+      "config": "configs/groq_gptoss120b_single.toml",
+      "args": {
+        "groups": 6
+      },
+      "run_id": "groq-gptoss120b-single-v1-20261221-051626-1d0182-58e5",
+      "status": "complete",
+      "cases": 72,
+      "statuses": {
+        "ok": 72
+      },
+      "cache_hits": 72,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.07,
+      "original_run": "groq-gptoss120b-single-v1-20261027-232507-1d0182-c899",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 72,
+        "identical": 72,
+        "different": 0
+      }
+    },
+    {
+      "label": "Groq HelpSteer2 rubric, 30 prompts",
+      "week": 4,
+      "config": "configs/groq_gptoss120b_pointwise.toml",
+      "args": {
+        "groups": 30
+      },
+      "run_id": "groq-gptoss120b-pointwise-v1-20261221-051626-5e3a0d-3d8e",
+      "status": "complete",
+      "cases": 60,
+      "statuses": {
+        "ok": 60
+      },
+      "cache_hits": 60,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.03,
+      "original_run": "groq-gptoss120b-pointwise-v1-20261027-234253-5e3a0d-99d0",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 60,
+        "identical": 60,
+        "different": 0
+      }
+    },
+    {
+      "label": "Baseline: longer",
+      "week": 2,
+      "config": "configs/baseline_longer.toml",
+      "args": {},
+      "run_id": "baseline-longer-20261221-051627-e02e3c-7f45",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.12,
+      "original_run": "baseline-longer-20261026-051548-927fda-96bf",
+      "matched_by": "same judge and cases",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Baseline: random",
+      "week": 2,
+      "config": "configs/baseline_random.toml",
+      "args": {},
+      "run_id": "baseline-random-20261221-051627-8fda21-35be",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.12,
+      "original_run": "baseline-random-20261026-051548-8dffcc-ac57",
+      "matched_by": "same judge and cases",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Baseline: always a",
+      "week": 2,
+      "config": "configs/baseline_always_a.toml",
+      "args": {},
+      "run_id": "baseline-always-a-20261221-051627-cfec37-d593",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.11,
+      "original_run": "baseline-always-a-20261026-051548-8945ca-f825",
+      "matched_by": "same judge and cases",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Baseline: longer, verbosity probe",
+      "week": 3,
+      "config": "configs/baseline_longer.toml",
+      "args": {
+        "probe": "verbosity"
+      },
+      "run_id": "baseline-longer+verbosity-20261221-051627-d06c1d-e17d",
+      "status": "complete",
+      "cases": 1251,
+      "statuses": {
+        "ok": 1251
+      },
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.13,
+      "original_run": "baseline-longer+verbosity-20261027-050918-d06c1d-ffe3",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 1251,
+        "identical": 1251,
+        "different": 0
+      }
+    },
+    {
+      "label": "Baseline: longer, HelpSteer2",
+      "week": 4,
+      "config": "configs/baseline_longer.toml",
+      "args": {
+        "dataset": "helpsteer2"
+      },
+      "run_id": "baseline-longer-20261221-051627-afdfaf-d0c4",
+      "status": "complete",
+      "cases": 816,
+      "statuses": {
+        "ok": 816
+      },
+      "cache_hits": 0,
+      "cache_misses": 0,
+      "spent_usd": 0.0,
+      "wall_s": 0.07,
+      "original_run": "baseline-longer-20261027-225948-afdfaf-572b",
+      "matched_by": "fingerprint",
+      "compare": {
+        "shared": 816,
+        "identical": 816,
+        "different": 0
+      }
+    }
+  ],
+  "summary": {
+    "entries": 26,
+    "reproduced": 26,
+    "skipped": 0,
+    "cases": 12991,
+    "model_calls": 0,
+    "spent_usd": 0.0,
+    "all_identical": true,
+    "wall_s": 2.4
+  }
+}

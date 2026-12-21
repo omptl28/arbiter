@@ -1,0 +1,144 @@
+{
+  "run_id": "gemini35flashlite-single-v1-20261027-231337-33d3b5-7032",
+  "name": "gemini35flashlite-single-v1",
+  "judge": "gemini:gemini-3.5-flash-lite",
+  "judge_settings": {
+    "client": {
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "thinking_level": "low"
+    },
+    "kind": "llm",
+    "max_parse_retries": 2,
+    "template": "single@v1",
+    "template_hash": "9476c54fe9950ba7aee4cafe19dcd651c85944eee4cd131cfc546148b496a1ba"
+  },
+  "dataset": "mtbench_reference",
+  "mode": "reference",
+  "split": "test",
+  "status": "complete",
+  "created_at": "2026-10-27T23:13:37+00:00",
+  "fingerprint": "33d3b502657e6ba87e84ab5b3cc094048578e3700a4abba3318f67fe0ddc0d74",
+  "coverage": {
+    "cases_in_run": 72,
+    "scored": 72,
+    "statuses": {
+      "ok": 72
+    }
+  },
+  "score_distribution": {
+    "overall": {
+      "1": 24,
+      "2": 6,
+      "3": 9,
+      "4": 2,
+      "5": 2,
+      "6": 2,
+      "7": 4,
+      "8": 1,
+      "9": 2,
+      "10": 20
+    }
+  },
+  "cost": {
+    "marginal_cost_usd": 0.0,
+    "input_tokens": 40773,
+    "output_tokens": 22817,
+    "cached_share": 0.0
+  },
+  "latency": {
+    "fresh_calls": 72,
+    "p50_s": 1.331397312489571,
+    "p95_s": 3.303089377578001
+  },
+  "pairwise_cases": 134,
+  "derived_scored": 134,
+  "derived_tie_share": 0.22388059701492538,
+  "agreement": {
+    "with_ties": {
+      "n_pairs": 231,
+      "accuracy": {
+        "point": 0.658008658008658,
+        "lo": 0.6045454545454545,
+        "hi": 0.7136563876651982,
+        "n": 231,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.48617524496001807,
+        "lo": 0.4116368286445013,
+        "hi": 0.5494392453019545,
+        "n": 231,
+        "n_groups": 6
+      }
+    },
+    "no_ties": {
+      "n_pairs": 128,
+      "accuracy": {
+        "point": 0.9140625,
+        "lo": 0.8666666666666667,
+        "hi": 0.9722285932721713,
+        "n": 128,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.8268568617806198,
+        "lo": 0.7282700829922045,
+        "hi": 0.9443754457486159,
+        "n": 128,
+        "n_groups": 6
+      }
+    }
+  },
+  "human_ceiling": {
+    "with_ties": {
+      "n_pairs": 146,
+      "accuracy": {
+        "point": 0.6917808219178082,
+        "lo": 0.5625,
+        "hi": 0.8372349521203829,
+        "n": 146,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.538623595505618,
+        "lo": 0.3083128726762539,
+        "hi": 0.7498757855458377,
+        "n": 146,
+        "n_groups": 6
+      }
+    },
+    "no_ties": {
+      "n_pairs": 75,
+      "accuracy": {
+        "point": 0.9333333333333333,
+        "lo": 0.851063829787234,
+        "hi": 0.9838773681515617,
+        "n": 75,
+        "n_groups": 6
+      },
+      "kappa": {
+        "point": 0.8665005339978641,
+        "lo": 0.6957605985037405,
+        "hi": 0.9677271603128769,
+        "n": 75,
+        "n_groups": 6
+      }
+    }
+  },
+  "win_rate_correlation": {
+    "n_answers": 72,
+    "spearman": {
+      "point": 0.6674387831473706,
+      "lo": 0.5084146560359533,
+      "hi": 0.7815017229415042,
+      "n": 72,
+      "n_groups": 6
+    }
+  },
+  "reference_sources": {
+    "gpt-4": 12,
+    "human": 60
+  }
+}

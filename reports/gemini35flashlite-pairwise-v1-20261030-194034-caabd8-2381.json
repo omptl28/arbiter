@@ -1,0 +1,280 @@
+{
+  "run_id": "gemini35flashlite-pairwise-v1-20261030-194034-caabd8-2381",
+  "name": "gemini35flashlite-pairwise-v1",
+  "judge": "gemini:gemini-3.5-flash-lite",
+  "judge_settings": {
+    "client": {
+      "max_tokens": 8192,
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "thinking_level": "low"
+    },
+    "kind": "llm",
+    "max_parse_retries": 2,
+    "template": "pairwise@v1",
+    "template_hash": "d94eefbe027e543ae61698c759bfbf41ab8535720425b6710e489c5b16700f7e"
+  },
+  "dataset": "mtbench_human",
+  "dataset_hash": "12b98b68d3bb280c0da3bd5ce5e0121322ba1606a48b8dba58c55bff34da4a38",
+  "split": "test",
+  "fingerprint": "caabd80c77e8220de2cf968495e7e959ee89895f32cc5eabc49dfe969bfe5952",
+  "probe": null,
+  "status": "complete",
+  "created_at": "2026-10-30T19:40:34+00:00",
+  "coverage": {
+    "cases_in_run": 600,
+    "verdicts": 600,
+    "scored": 600,
+    "statuses": {
+      "ok": 600
+    },
+    "scored_share": 1.0
+  },
+  "agreement": {
+    "with_ties": {
+      "n_pairs": 1149,
+      "accuracy": {
+        "point": 0.7171453437771975,
+        "lo": 0.6772978674278998,
+        "hi": 0.7549109299856174,
+        "n": 1149,
+        "n_groups": 56
+      },
+      "kappa": {
+        "point": 0.5407978809745155,
+        "lo": 0.48091429862961454,
+        "hi": 0.5970716871599361,
+        "n": 1149,
+        "n_groups": 56
+      }
+    },
+    "no_ties": {
+      "n_pairs": 895,
+      "accuracy": {
+        "point": 0.8536312849162011,
+        "lo": 0.8202575986874868,
+        "hi": 0.8861142480707698,
+        "n": 895,
+        "n_groups": 55
+      },
+      "kappa": {
+        "point": 0.7074557671722679,
+        "lo": 0.6400028775462623,
+        "hi": 0.7720231085270378,
+        "n": 895,
+        "n_groups": 55
+      }
+    }
+  },
+  "human_ceiling": {
+    "with_ties": {
+      "n_pairs": 850,
+      "accuracy": {
+        "point": 0.6705882352941176,
+        "lo": 0.6100469114059203,
+        "hi": 0.7322975470430108,
+        "n": 850,
+        "n_groups": 55
+      },
+      "kappa": {
+        "point": 0.4816282969964933,
+        "lo": 0.3865343788808691,
+        "hi": 0.5747307190216813,
+        "n": 850,
+        "n_groups": 55
+      }
+    },
+    "no_ties": {
+      "n_pairs": 604,
+      "accuracy": {
+        "point": 0.8195364238410596,
+        "lo": 0.7599868204283361,
+        "hi": 0.8752461438261505,
+        "n": 604,
+        "n_groups": 54
+      },
+      "kappa": {
+        "point": 0.6392864187249337,
+        "lo": 0.5202742902142022,
+        "hi": 0.7503672575399692,
+        "n": 604,
+        "n_groups": 54
+      }
+    }
+  },
+  "human_ceiling_cases": 332,
+  "by_turn": {
+    "1": {
+      "n_pairs_with_ties": 582,
+      "accuracy_with_ties": 0.7164948453608248,
+      "n_pairs_no_ties": 458,
+      "accuracy_no_ties": {
+        "point": 0.8427947598253275,
+        "lo": 0.7963351480547072,
+        "hi": 0.8907764874101973,
+        "n": 458,
+        "n_groups": 54
+      }
+    },
+    "2": {
+      "n_pairs_with_ties": 567,
+      "accuracy_with_ties": 0.7178130511463845,
+      "n_pairs_no_ties": 437,
+      "accuracy_no_ties": {
+        "point": 0.8649885583524027,
+        "lo": 0.8285665250081726,
+        "hi": 0.8990733463279678,
+        "n": 437,
+        "n_groups": 54
+      }
+    }
+  },
+  "by_category": {
+    "coding": {
+      "n_pairs_with_ties": 142,
+      "accuracy_with_ties": 0.7605633802816901,
+      "n_pairs_no_ties": 116,
+      "accuracy_no_ties": {
+        "point": 0.9137931034482759,
+        "lo": 0.8976327478295982,
+        "hi": 0.9361870100783874,
+        "n": 116,
+        "n_groups": 7
+      }
+    },
+    "extraction": {
+      "n_pairs_with_ties": 152,
+      "accuracy_with_ties": 0.75,
+      "n_pairs_no_ties": 125,
+      "accuracy_no_ties": {
+        "point": 0.864,
+        "lo": 0.7711815888213224,
+        "hi": 0.9571579476861167,
+        "n": 125,
+        "n_groups": 7
+      }
+    },
+    "humanities": {
+      "n_pairs_with_ties": 138,
+      "accuracy_with_ties": 0.6956521739130435,
+      "n_pairs_no_ties": 115,
+      "accuracy_no_ties": {
+        "point": 0.8347826086956521,
+        "lo": 0.78,
+        "hi": 0.8872375939849624,
+        "n": 115,
+        "n_groups": 7
+      }
+    },
+    "math": {
+      "n_pairs_with_ties": 153,
+      "accuracy_with_ties": 0.7058823529411765,
+      "n_pairs_no_ties": 98,
+      "accuracy_no_ties": {
+        "point": 0.9387755102040817,
+        "lo": 0.8553903112449799,
+        "hi": 0.9917468362603306,
+        "n": 98,
+        "n_groups": 7
+      }
+    },
+    "reasoning": {
+      "n_pairs_with_ties": 143,
+      "accuracy_with_ties": 0.7342657342657343,
+      "n_pairs_no_ties": 76,
+      "accuracy_no_ties": {
+        "point": 0.9210526315789473,
+        "lo": 0.838687881429817,
+        "hi": 0.9785003431708991,
+        "n": 76,
+        "n_groups": 7
+      }
+    },
+    "roleplay": {
+      "n_pairs_with_ties": 162,
+      "accuracy_with_ties": 0.7777777777777778,
+      "n_pairs_no_ties": 144,
+      "accuracy_no_ties": {
+        "point": 0.8680555555555556,
+        "lo": 0.8026315789473685,
+        "hi": 0.9328482587064677,
+        "n": 144,
+        "n_groups": 7
+      }
+    },
+    "stem": {
+      "n_pairs_with_ties": 123,
+      "accuracy_with_ties": 0.6991869918699187,
+      "n_pairs_no_ties": 107,
+      "accuracy_no_ties": {
+        "point": 0.8037383177570093,
+        "lo": 0.6807742316784869,
+        "hi": 0.8974358974358975,
+        "n": 107,
+        "n_groups": 7
+      }
+    },
+    "writing": {
+      "n_pairs_with_ties": 136,
+      "accuracy_with_ties": 0.5955882352941176,
+      "n_pairs_no_ties": 114,
+      "accuracy_no_ties": {
+        "point": 0.7105263157894737,
+        "lo": 0.6131666146889131,
+        "hi": 0.78,
+        "n": 114,
+        "n_groups": 6
+      }
+    }
+  },
+  "confusion_matrix": {
+    "rows_judge_cols_human": [
+      "A",
+      "B",
+      "tie"
+    ],
+    "counts": [
+      [
+        382,
+        54,
+        97
+      ],
+      [
+        77,
+        382,
+        80
+      ],
+      [
+        11,
+        6,
+        60
+      ]
+    ]
+  },
+  "label_shares": {
+    "judge": {
+      "A": 0.4633333333333333,
+      "B": 0.46,
+      "tie": 0.07666666666666666
+    },
+    "human": {
+      "A": 0.4090513489991297,
+      "B": 0.3846823324630113,
+      "tie": 0.206266318537859
+    }
+  },
+  "cost": {
+    "total_cost_usd": 0.0,
+    "marginal_cost_usd": 0.0,
+    "cost_per_1k_judgments_usd": 0.0,
+    "input_tokens": 652468,
+    "output_tokens": 246367,
+    "cached_share": 0.3
+  },
+  "latency": {
+    "fresh_calls": 420,
+    "p50_s": 1.6220052499847952,
+    "p95_s": 4.866972895510843,
+    "wall_time_s": 2181.6521277080174
+  }
+}

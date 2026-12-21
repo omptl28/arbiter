@@ -1,0 +1,11 @@
+{
+  "dataset": "mtbench_human",
+  "source_url": "https://huggingface.co/api/datasets/lmsys/mt_bench_human_judgments/parquet/default/human/0.parquet",
+  "raw_sha256": "4877bc46a40929f4082c3c79593700fb897b1d6c7f4c473032694a01322f5769",
+  "raw_rows": 3355,
+  "cases": 1814,
+  "processed_sha256": "12b98b68d3bb280c0da3bd5ce5e0121322ba1606a48b8dba58c55bff34da4a38",
+  "split_salt": "arbiter-split-v1",
+  "order_salt": "arbiter-order-v1",
+  "built_at": "2026-10-26T05:10:44+00:00"
+}

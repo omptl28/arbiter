@@ -1,0 +1,148 @@
+{
+  "run_id": "ollama-qwen35-9b-reference-v1-20261027-223624-c7b5cf-1ecb",
+  "name": "ollama-qwen35-9b-reference-v1",
+  "judge": "ollama:qwen3.5:9b",
+  "judge_settings": {
+    "client": {
+      "digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+      "max_tokens": 2048,
+      "model": "qwen3.5:9b",
+      "num_ctx": 10240,
+      "provider": "ollama",
+      "seed": 0,
+      "temperature": 0.0,
+      "think": false
+    },
+    "kind": "llm",
+    "max_parse_retries": 2,
+    "template": "reference@v1",
+    "template_hash": "12a165944d97fab170f13c21257ddd259002139ec81c456de45d18277a9af03e"
+  },
+  "dataset": "mtbench_reference",
+  "mode": "reference",
+  "split": "test",
+  "status": "complete",
+  "created_at": "2026-10-27T22:36:24+00:00",
+  "fingerprint": "c7b5cf93a150c8ba1492c1008e67d61e97717e36cc565b35cbab6c6eeaba9cda",
+  "coverage": {
+    "cases_in_run": 252,
+    "scored": 252,
+    "statuses": {
+      "ok": 252
+    }
+  },
+  "score_distribution": {
+    "overall": {
+      "1": 52,
+      "2": 112,
+      "3": 5,
+      "4": 2,
+      "5": 6,
+      "6": 4,
+      "7": 3,
+      "8": 1,
+      "9": 7,
+      "10": 60
+    }
+  },
+  "cost": {
+    "marginal_cost_usd": 0.0,
+    "input_tokens": 182737,
+    "output_tokens": 26489,
+    "cached_share": 0.003968253968253968
+  },
+  "latency": {
+    "fresh_calls": 251,
+    "p50_s": 6.268003124976531,
+    "p95_s": 14.118944687477779
+  },
+  "pairwise_cases": 464,
+  "derived_scored": 464,
+  "derived_tie_share": 0.3642241379310345,
+  "agreement": {
+    "with_ties": {
+      "n_pairs": 859,
+      "accuracy": {
+        "point": 0.6845168800931315,
+        "lo": 0.6322920317617626,
+        "hi": 0.7316596412926688,
+        "n": 859,
+        "n_groups": 21
+      },
+      "kappa": {
+        "point": 0.5264897563991993,
+        "lo": 0.446708001346672,
+        "hi": 0.596576869443803,
+        "n": 859,
+        "n_groups": 21
+      }
+    },
+    "no_ties": {
+      "n_pairs": 432,
+      "accuracy": {
+        "point": 0.9259259259259259,
+        "lo": 0.8899926470588235,
+        "hi": 0.9571770381783047,
+        "n": 432,
+        "n_groups": 21
+      },
+      "kappa": {
+        "point": 0.8512908777969019,
+        "lo": 0.7785804869317725,
+        "hi": 0.9136728109834662,
+        "n": 432,
+        "n_groups": 21
+      }
+    }
+  },
+  "human_ceiling": {
+    "with_ties": {
+      "n_pairs": 587,
+      "accuracy": {
+        "point": 0.7325383304940375,
+        "lo": 0.6646134185303514,
+        "hi": 0.7987122656315794,
+        "n": 587,
+        "n_groups": 21
+      },
+      "kappa": {
+        "point": 0.5991117375058181,
+        "lo": 0.4918094012139836,
+        "hi": 0.6950248426337701,
+        "n": 587,
+        "n_groups": 21
+      }
+    },
+    "no_ties": {
+      "n_pairs": 324,
+      "accuracy": {
+        "point": 0.9351851851851852,
+        "lo": 0.8840568352187543,
+        "hi": 0.9690417695759557,
+        "n": 324,
+        "n_groups": 20
+      },
+      "kappa": {
+        "point": 0.870320957536022,
+        "lo": 0.7676605069095334,
+        "hi": 0.9371308477929202,
+        "n": 324,
+        "n_groups": 20
+      }
+    }
+  },
+  "win_rate_correlation": {
+    "n_answers": 252,
+    "spearman": {
+      "point": 0.6635806795961234,
+      "lo": 0.598022591018426,
+      "hi": 0.7252458802152869,
+      "n": 252,
+      "n_groups": 21
+    }
+  },
+  "reference_sources": {
+    "human": 228,
+    "gpt-4": 24
+  }
+}

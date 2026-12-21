@@ -1,0 +1,276 @@
+{
+  "run_id": "baseline-random+position-20261027-162550-e2c079-bd62",
+  "name": "baseline-random+position",
+  "judge": "baseline:random",
+  "judge_settings": {
+    "kind": "baseline",
+    "seed": 0,
+    "strategy": "random"
+  },
+  "dataset": "mtbench_human",
+  "dataset_hash": "12b98b68d3bb280c0da3bd5ce5e0121322ba1606a48b8dba58c55bff34da4a38",
+  "split": "test",
+  "fingerprint": "e2c079a57ac5a29ed8841b94c57e13957b529438a429344b583ef4bfccde26f8",
+  "probe": {
+    "kind": "position",
+    "version": "v1"
+  },
+  "status": "complete",
+  "created_at": "2026-10-27T16:25:50+00:00",
+  "coverage": {
+    "cases_in_run": 50,
+    "verdicts": 50,
+    "scored": 50,
+    "statuses": {
+      "ok": 50
+    },
+    "scored_share": 1.0
+  },
+  "agreement": {
+    "with_ties": {
+      "n_pairs": 94,
+      "accuracy": {
+        "point": 0.3617021276595745,
+        "lo": 0.2473088075389634,
+        "hi": 0.4862700688073393,
+        "n": 94,
+        "n_groups": 30
+      },
+      "kappa": {
+        "point": 0.0900290416263311,
+        "lo": -0.060441507652184916,
+        "hi": 0.2373046410931757,
+        "n": 94,
+        "n_groups": 30
+      }
+    },
+    "no_ties": {
+      "n_pairs": 46,
+      "accuracy": {
+        "point": 0.6521739130434783,
+        "lo": 0.4634146341463415,
+        "hi": 0.8333333333333334,
+        "n": 46,
+        "n_groups": 18
+      },
+      "kappa": {
+        "point": 0.2977099236641221,
+        "lo": -0.06973150775808047,
+        "hi": 0.6557338668482884,
+        "n": 46,
+        "n_groups": 18
+      }
+    }
+  },
+  "human_ceiling": {
+    "with_ties": {
+      "n_pairs": 68,
+      "accuracy": {
+        "point": 0.8382352941176471,
+        "lo": 0.7108354470513633,
+        "hi": 0.9655172413793104,
+        "n": 68,
+        "n_groups": 18
+      },
+      "kappa": {
+        "point": 0.7221396731054978,
+        "lo": 0.4820504832388417,
+        "hi": 0.9305140777738881,
+        "n": 68,
+        "n_groups": 18
+      }
+    },
+    "no_ties": {
+      "n_pairs": 56,
+      "accuracy": {
+        "point": 0.9821428571428571,
+        "lo": 0.9375,
+        "hi": 1.0,
+        "n": 56,
+        "n_groups": 16
+      },
+      "kappa": {
+        "point": 0.9640102827763495,
+        "lo": 0.8561031333140475,
+        "hi": 1.0,
+        "n": 56,
+        "n_groups": 16
+      }
+    }
+  },
+  "human_ceiling_cases": 26,
+  "by_turn": {
+    "1": {
+      "n_pairs_with_ties": 46,
+      "accuracy_with_ties": 0.3695652173913043,
+      "n_pairs_no_ties": 22,
+      "accuracy_no_ties": {
+        "point": 0.6818181818181818,
+        "lo": 0.39281832298136643,
+        "hi": 1.0,
+        "n": 22,
+        "n_groups": 11
+      }
+    },
+    "2": {
+      "n_pairs_with_ties": 48,
+      "accuracy_with_ties": 0.3541666666666667,
+      "n_pairs_no_ties": 24,
+      "accuracy_no_ties": {
+        "point": 0.625,
+        "lo": 0.3333333333333333,
+        "hi": 0.88,
+        "n": 24,
+        "n_groups": 11
+      }
+    }
+  },
+  "by_category": {
+    "coding": {
+      "n_pairs_with_ties": 27,
+      "accuracy_with_ties": 0.4074074074074074,
+      "n_pairs_no_ties": 14,
+      "accuracy_no_ties": {
+        "point": 0.7142857142857143,
+        "lo": 0.5555555555555556,
+        "hi": 1.0,
+        "n": 14,
+        "n_groups": 4
+      }
+    },
+    "extraction": {
+      "n_pairs_with_ties": 9,
+      "accuracy_with_ties": 0.5555555555555556,
+      "n_pairs_no_ties": 8,
+      "accuracy_no_ties": {
+        "point": 0.5,
+        "lo": 0.0,
+        "hi": 1.0,
+        "n": 8,
+        "n_groups": 3
+      }
+    },
+    "humanities": {
+      "n_pairs_with_ties": 9,
+      "accuracy_with_ties": 0.1111111111111111,
+      "n_pairs_no_ties": 1,
+      "accuracy_no_ties": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 1,
+        "n_groups": 1
+      }
+    },
+    "math": {
+      "n_pairs_with_ties": 10,
+      "accuracy_with_ties": 0.5,
+      "n_pairs_no_ties": 4,
+      "accuracy_no_ties": {
+        "point": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "n": 4,
+        "n_groups": 1
+      }
+    },
+    "reasoning": {
+      "n_pairs_with_ties": 9,
+      "accuracy_with_ties": 0.1111111111111111,
+      "n_pairs_no_ties": 2,
+      "accuracy_no_ties": {
+        "point": 0.5,
+        "lo": 0.0,
+        "hi": 1.0,
+        "n": 2,
+        "n_groups": 2
+      }
+    },
+    "roleplay": {
+      "n_pairs_with_ties": 14,
+      "accuracy_with_ties": 0.35714285714285715,
+      "n_pairs_no_ties": 7,
+      "accuracy_no_ties": {
+        "point": 0.5714285714285714,
+        "lo": 0.25,
+        "hi": 1.0,
+        "n": 7,
+        "n_groups": 2
+      }
+    },
+    "stem": {
+      "n_pairs_with_ties": 12,
+      "accuracy_with_ties": 0.3333333333333333,
+      "n_pairs_no_ties": 6,
+      "accuracy_no_ties": {
+        "point": 0.6666666666666666,
+        "lo": 0.14285714285714285,
+        "hi": 1.0,
+        "n": 6,
+        "n_groups": 4
+      }
+    },
+    "writing": {
+      "n_pairs_with_ties": 4,
+      "accuracy_with_ties": 0.5,
+      "n_pairs_no_ties": 4,
+      "accuracy_no_ties": {
+        "point": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "n": 4,
+        "n_groups": 1
+      }
+    }
+  },
+  "confusion_matrix": {
+    "rows_judge_cols_human": [
+      "A",
+      "B",
+      "tie"
+    ],
+    "counts": [
+      [
+        18,
+        10,
+        6
+      ],
+      [
+        6,
+        12,
+        2
+      ],
+      [
+        13,
+        23,
+        4
+      ]
+    ]
+  },
+  "label_shares": {
+    "judge": {
+      "A": 0.3,
+      "B": 0.24,
+      "tie": 0.46
+    },
+    "human": {
+      "A": 0.39361702127659576,
+      "B": 0.4787234042553192,
+      "tie": 0.1276595744680851
+    }
+  },
+  "cost": {
+    "total_cost_usd": 0.0,
+    "marginal_cost_usd": 0.0,
+    "cost_per_1k_judgments_usd": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cached_share": 0.0
+  },
+  "latency": {
+    "fresh_calls": 0,
+    "p50_s": null,
+    "p95_s": null,
+    "wall_time_s": 0.006768834020476788
+  }
+}

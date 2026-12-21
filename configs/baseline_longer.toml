@@ -1,0 +1,11 @@
+# Baseline judge: longer. No model calls, zero cost. The floor an LLM judge must beat.
+name = "baseline-longer"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+
+[judge]
+kind = "baseline"
+strategy = "longer"
+seed = 0

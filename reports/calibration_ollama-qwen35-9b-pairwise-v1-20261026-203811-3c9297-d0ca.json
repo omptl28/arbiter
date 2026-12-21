@@ -1,0 +1,262 @@
+{
+  "run_id": "ollama-qwen35-9b-pairwise-v1-20261026-203811-3c9297-d0ca",
+  "judge": "ollama:qwen3.5:9b",
+  "split": "test",
+  "n_cases": 1251,
+  "verdicts_with_confidence": 1250,
+  "position_probe_run": "ollama-qwen35-9b-pairwise-v1+position-20261027-050648-9bdcf6-bf6b",
+  "stats": {
+    "with_ties": {
+      "n_pairs": 2340,
+      "accuracy": 0.6311965811965812,
+      "mean_confidence": 0.945346153846154,
+      "ece": {
+        "point": 0.31414957264957266,
+        "lo": 0.27559666409740785,
+        "hi": 0.3568588212263997,
+        "n": 2340,
+        "n_groups": 56
+      },
+      "mce": 0.4861764705882352,
+      "brier": {
+        "point": 0.32179824786324784,
+        "lo": 0.2877402336559183,
+        "hi": 0.3607410839102271,
+        "n": 2340,
+        "n_groups": 56
+      },
+      "gap": {
+        "point": 0.3141495726495728,
+        "lo": 0.2753290033386883,
+        "hi": 0.35685882122639984,
+        "n": 2340,
+        "n_groups": 56
+      },
+      "auroc": {
+        "point": 0.626589552748164,
+        "lo": 0.5798292885959059,
+        "hi": 0.6692138014672849,
+        "n": 2340,
+        "n_groups": 56
+      },
+      "bins": [
+        {
+          "lo": 0.0,
+          "hi": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.4,
+          "n": 1,
+          "mean_confidence": 0.3,
+          "accuracy": 0.0
+        },
+        {
+          "lo": 0.4,
+          "hi": 0.5,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.6,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.6,
+          "hi": 0.7,
+          "n": 48,
+          "mean_confidence": 0.6010416666666667,
+          "accuracy": 0.3541666666666667
+        },
+        {
+          "lo": 0.7,
+          "hi": 0.8,
+          "n": 5,
+          "mean_confidence": 0.73,
+          "accuracy": 0.2
+        },
+        {
+          "lo": 0.8,
+          "hi": 0.9,
+          "n": 170,
+          "mean_confidence": 0.833235294117647,
+          "accuracy": 0.34705882352941175
+        },
+        {
+          "lo": 0.9,
+          "hi": 1.0,
+          "n": 2116,
+          "mean_confidence": 0.9629773156899811,
+          "accuracy": 0.6616257088846881
+        }
+      ],
+      "share_at_or_above_0_95": 0.8282051282051283,
+      "order_consistency": {
+        "auroc": {
+          "point": 0.6298551525084121,
+          "lo": 0.6020668378463966,
+          "hi": 0.6567407945787643,
+          "n": 2340,
+          "n_groups": 56
+        },
+        "share_consistent": 0.7606837606837606,
+        "accuracy_consistent": 0.7106741573033708,
+        "accuracy_flipped": 0.37857142857142856,
+        "auroc_combined": {
+          "point": 0.6958351737063714,
+          "lo": 0.6644972593874383,
+          "hi": 0.7273959994470112,
+          "n": 2340,
+          "n_groups": 56
+        }
+      }
+    },
+    "no_ties": {
+      "n_pairs": 1783,
+      "accuracy": 0.802019068984857,
+      "mean_confidence": 0.9513572630398204,
+      "ece": {
+        "point": 0.15152551878855858,
+        "lo": 0.12526752922397505,
+        "hi": 0.1791682514837869,
+        "n": 1783,
+        "n_groups": 56
+      },
+      "mce": 0.31214953271028034,
+      "brier": {
+        "point": 0.17504223219293327,
+        "lo": 0.14852100545941413,
+        "hi": 0.20122545213092055,
+        "n": 1783,
+        "n_groups": 56
+      },
+      "gap": {
+        "point": 0.1493381940549634,
+        "lo": 0.12165469088669932,
+        "hi": 0.1775787955584558,
+        "n": 1783,
+        "n_groups": 56
+      },
+      "auroc": {
+        "point": 0.6511103627250936,
+        "lo": 0.6048180432409535,
+        "hi": 0.6966339855844814,
+        "n": 1783,
+        "n_groups": 56
+      },
+      "bins": [
+        {
+          "lo": 0.0,
+          "hi": 0.1,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.1,
+          "hi": 0.2,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.2,
+          "hi": 0.3,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.3,
+          "hi": 0.4,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.4,
+          "hi": 0.5,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.5,
+          "hi": 0.6,
+          "n": 0,
+          "mean_confidence": null,
+          "accuracy": null
+        },
+        {
+          "lo": 0.6,
+          "hi": 0.7,
+          "n": 25,
+          "mean_confidence": 0.602,
+          "accuracy": 0.68
+        },
+        {
+          "lo": 0.7,
+          "hi": 0.8,
+          "n": 3,
+          "mean_confidence": 0.7333333333333334,
+          "accuracy": 0.3333333333333333
+        },
+        {
+          "lo": 0.8,
+          "hi": 0.9,
+          "n": 107,
+          "mean_confidence": 0.8355140186915887,
+          "accuracy": 0.5233644859813084
+        },
+        {
+          "lo": 0.9,
+          "hi": 1.0,
+          "n": 1648,
+          "mean_confidence": 0.9645752427184465,
+          "accuracy": 0.8228155339805825
+        }
+      ],
+      "share_at_or_above_0_95": 0.8620302860347728,
+      "order_consistency": {
+        "auroc": {
+          "point": 0.6524138750767646,
+          "lo": 0.6167588750480306,
+          "hi": 0.6867901338066078,
+          "n": 1783,
+          "n_groups": 56
+        },
+        "share_consistent": 0.8053841839596186,
+        "accuracy_consistent": 0.862116991643454,
+        "accuracy_flipped": 0.553314121037464,
+        "auroc_combined": {
+          "point": 0.7351641276570455,
+          "lo": 0.6965681035084131,
+          "hi": 0.7741440532363876,
+          "n": 1783,
+          "n_groups": 56
+        }
+      }
+    }
+  }
+}

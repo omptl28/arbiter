@@ -1,0 +1,22 @@
+# Week 4: single mode on mtbench_single, local Qwen 3.5 9B (free).
+name = "ollama-qwen35-9b-single-v1"
+
+[dataset]
+name = "mtbench_single"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "ollama"
+model = "qwen3.5:9b"
+template = "single@v1"
+max_tokens = 2048          # num_predict
+num_ctx = 10240
+think = false
+seed = 0
+max_parse_retries = 2
+
+[runtime]
+concurrency = 1            # one model on one laptop
+allow_paid = false

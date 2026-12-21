@@ -1,0 +1,28 @@
+# Groq, FREE plan: openai/gpt-oss-120b. Costs $0. The main hosted judge.
+# Needs GROQ_API_KEY in .env, from console.groq.com on the Free plan (no payment method).
+# Free limits: 30 requests/min, 1,000/day, 8,000 tokens/min, 200,000 tokens/day.
+# A case uses ~1,500 tokens, so expect ~130 cases/day; the full 1,251-case test
+# split takes about 10 days. When the daily limit is hit the run stops (nothing is
+# charged); continue later with --resume. If a response shows paid-plan limits,
+# Arbiter stops immediately.
+name = "groq-gptoss120b-pairwise-v1"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+limit = 0
+
+[judge]
+kind = "llm"
+provider = "groq"
+model = "openai/gpt-oss-120b"
+template = "pairwise@v1"
+max_tokens = 2500          # reasoning + reply; prompt + this must stay under 8,000 tokens/min
+reasoning_effort = "low"   # low | medium | high; higher uses more of the daily token budget
+seed = 0
+requests_per_minute = 4    # ~4 x 1,800 tokens stays under 8,000 tokens/minute
+max_parse_retries = 2
+
+[runtime]
+concurrency = 1
+allow_paid = false

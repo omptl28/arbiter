@@ -1,0 +1,13 @@
+# Run the Arbiter dashboard locally:  docker compose up   ->  http://127.0.0.1:8000
+# Uses the results already in ./store (run benchmarks on the host with `arbiter run ...`).
+services:
+  dashboard:
+    build: .
+    image: arbiter:local
+    ports:
+      - "127.0.0.1:8000:8000"   # this machine only
+    volumes:
+      - ./store:/app/store        # result store (SQLite)
+      - ./data:/app/data:ro       # MT-Bench, FastChat and HelpSteer2 files (`arbiter data fetch`)
+      - ./reports:/app/reports    # the dashboard rebuilds the summary reports here
+    restart: unless-stopped

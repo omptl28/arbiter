@@ -1,0 +1,15 @@
+# Offline dry run of the full LLM-judge path (template, cache, parser, store)
+# with a scripted fake model. Costs nothing, needs no key. Its numbers are
+# meaningless; it exists to check the plumbing.
+name = "fake-dryrun"
+
+[dataset]
+name = "mtbench_human"
+split = "dev"
+limit = 50
+
+[judge]
+kind = "llm"
+provider = "fake"
+model = "fake-judge-1"
+template = "pairwise@v1"

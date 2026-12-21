@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 656" width="680" height="656" role="img" aria-label="Reliability: 320 MT-Bench test cases" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<style>
+svg{--surface:#fcfcfb;--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--grid:#e6e5e1;--s0:#2a78d6;--s1:#eb6834;--s2:#1baf7a;}
+@media (prefers-color-scheme: dark){svg{--surface:#1a1a19;--ink:#f0efec;--ink2:#c3c2b7;--muted:#8f8e88;--grid:#33332f;--s0:#3987e5;--s1:#d95926;--s2:#199e70;}}
+.t{fill:var(--ink)} .t2{fill:var(--ink2)} .m{fill:var(--muted)} .g{stroke:var(--grid)}
+</style>
+<rect width="680" height="656" fill="var(--surface)"/>
+<text x="64" y="24" class="t" font-size="16" font-weight="600">Reliability: 320 MT-Bench test cases</text>
+<text x="64" y="42" class="t2" font-size="12">Accuracy = share of expert votes the verdict matched, ties included</text>
+<line x1="64.0" y1="56" x2="64.0" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="416.0" x2="530" y2="416.0" class="g" stroke-width="1"/>
+<text x="64.0" y="432" class="m" font-size="11" text-anchor="middle">0.0</text>
+<text x="56" y="420.0" class="m" font-size="11" text-anchor="end">0.0</text>
+<line x1="110.6" y1="56" x2="110.6" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="380.0" x2="530" y2="380.0" class="g" stroke-width="1"/>
+<line x1="157.2" y1="56" x2="157.2" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="344.0" x2="530" y2="344.0" class="g" stroke-width="1"/>
+<text x="157.2" y="432" class="m" font-size="11" text-anchor="middle">0.2</text>
+<text x="56" y="348.0" class="m" font-size="11" text-anchor="end">0.2</text>
+<line x1="203.8" y1="56" x2="203.8" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="308.0" x2="530" y2="308.0" class="g" stroke-width="1"/>
+<line x1="250.4" y1="56" x2="250.4" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="272.0" x2="530" y2="272.0" class="g" stroke-width="1"/>
+<text x="250.4" y="432" class="m" font-size="11" text-anchor="middle">0.4</text>
+<text x="56" y="276.0" class="m" font-size="11" text-anchor="end">0.4</text>
+<line x1="297.0" y1="56" x2="297.0" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="236.0" x2="530" y2="236.0" class="g" stroke-width="1"/>
+<line x1="343.6" y1="56" x2="343.6" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="200.0" x2="530" y2="200.0" class="g" stroke-width="1"/>
+<text x="343.6" y="432" class="m" font-size="11" text-anchor="middle">0.6</text>
+<text x="56" y="204.0" class="m" font-size="11" text-anchor="end">0.6</text>
+<line x1="390.2" y1="56" x2="390.2" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="164.0" x2="530" y2="164.0" class="g" stroke-width="1"/>
+<line x1="436.8" y1="56" x2="436.8" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="128.0" x2="530" y2="128.0" class="g" stroke-width="1"/>
+<text x="436.8" y="432" class="m" font-size="11" text-anchor="middle">0.8</text>
+<text x="56" y="132.0" class="m" font-size="11" text-anchor="end">0.8</text>
+<line x1="483.4" y1="56" x2="483.4" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="92.0" x2="530" y2="92.0" class="g" stroke-width="1"/>
+<line x1="530.0" y1="56" x2="530.0" y2="416" class="g" stroke-width="1"/>
+<line x1="64" y1="56.0" x2="530" y2="56.0" class="g" stroke-width="1"/>
+<text x="530.0" y="432" class="m" font-size="11" text-anchor="middle">1.0</text>
+<text x="56" y="60.0" class="m" font-size="11" text-anchor="end">1.0</text>
+<text x="297.0" y="448" class="t2" font-size="12" text-anchor="middle">Stated confidence (bin mean)</text>
+<text transform="translate(18 236.0) rotate(-90)" class="t2" font-size="12" text-anchor="middle">Share of expert votes matched</text>
+<line x1="64" y1="416" x2="530" y2="56" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="352.9" y="178.4" class="m" font-size="11" transform="rotate(-37.7 352.9 178.4)">perfect calibration</text>
+<line x1="64" y1="604.0" x2="530" y2="604.0" class="g" stroke-width="1"/>
+<text x="56" y="608.0" class="m" font-size="11" text-anchor="end">1</text>
+<line x1="64" y1="567.3" x2="530" y2="567.3" class="g" stroke-width="1"/>
+<text x="56" y="571.3" class="m" font-size="11" text-anchor="end">10</text>
+<line x1="64" y1="530.7" x2="530" y2="530.7" class="g" stroke-width="1"/>
+<text x="56" y="534.7" class="m" font-size="11" text-anchor="end">100</text>
+<line x1="64" y1="494.0" x2="530" y2="494.0" class="g" stroke-width="1"/>
+<text x="56" y="498.0" class="m" font-size="11" text-anchor="end">1,000</text>
+<text x="64" y="486" class="t2" font-size="12">Vote pairs per confidence bin (log scale)</text>
+<line x1="64" y1="604" x2="530" y2="604" stroke="var(--muted)" stroke-width="1"/>
+<text x="64.0" y="620" class="m" font-size="11" text-anchor="middle">0.0</text>
+<text x="157.2" y="620" class="m" font-size="11" text-anchor="middle">0.2</text>
+<text x="250.4" y="620" class="m" font-size="11" text-anchor="middle">0.4</text>
+<text x="343.6" y="620" class="m" font-size="11" text-anchor="middle">0.6</text>
+<text x="436.8" y="620" class="m" font-size="11" text-anchor="middle">0.8</text>
+<text x="530.0" y="620" class="m" font-size="11" text-anchor="middle">1.0</text>
+<path d="M426.1,227.4 L463.2,286.0 L513.2,146.0" fill="none" stroke="var(--s0)" stroke-width="2" stroke-linejoin="round"/>
+<g><title>gpt-oss-120b (Groq): confidence 0.6-0.7, 2 vote pairs, mean confidence 0.650, matched 0.0% (too few to read)</title><circle cx="366.9" cy="416.0" r="9" fill="transparent"/><circle cx="366.9" cy="416.0" r="5" fill="var(--surface)" stroke="var(--s0)" stroke-width="2"/></g>
+<g><title>gpt-oss-120b (Groq): confidence 0.7-0.8, 84 vote pairs, mean confidence 0.777, matched 52.4%</title><circle cx="426.1" cy="227.4" r="9" fill="transparent"/><circle cx="426.1" cy="227.4" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<g><title>gpt-oss-120b (Groq): confidence 0.8-0.9, 36 vote pairs, mean confidence 0.857, matched 36.1%</title><circle cx="463.2" cy="286.0" r="9" fill="transparent"/><circle cx="463.2" cy="286.0" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<g><title>gpt-oss-120b (Groq): confidence 0.9-1.0, 492 vote pairs, mean confidence 0.964, matched 75.0%</title><circle cx="513.2" cy="146.0" r="9" fill="transparent"/><circle cx="513.2" cy="146.0" r="5" fill="var(--s0)" stroke="var(--surface)" stroke-width="2"/></g>
+<g><title>gpt-oss-120b (Groq): 2 vote pairs with confidence 0.6-0.7</title><path d="M347.6,604 V595.0 q0,-2 2,-2 H384.2 q2,0 2,2 V604 Z" fill="var(--s0)"/></g>
+<g><title>gpt-oss-120b (Groq): 84 vote pairs with confidence 0.7-0.8</title><path d="M394.2,604 V535.4 q0,-2 2,-2 H430.8 q2,0 2,2 V604 Z" fill="var(--s0)"/></g>
+<g><title>gpt-oss-120b (Groq): 36 vote pairs with confidence 0.8-0.9</title><path d="M440.8,604 V548.9 q0,-2 2,-2 H477.4 q2,0 2,2 V604 Z" fill="var(--s0)"/></g>
+<g><title>gpt-oss-120b (Groq): 492 vote pairs with confidence 0.9-1.0</title><path d="M487.4,604 V507.3 q0,-2 2,-2 H524.0 q2,0 2,2 V604 Z" fill="var(--s0)"/></g>
+<rect x="542" y="137.0" width="10" height="10" rx="2" fill="var(--s0)"/>
+<text x="558" y="146.0" class="t" font-size="12">gpt-oss-120b (Groq)</text>
+<text x="558" y="160.0" class="t2" font-size="11">ECE 0.237</text>
+<text x="558" y="174.0" class="t2" font-size="11">confidence 93%</text>
+<text x="558" y="188.0" class="t2" font-size="11">accuracy 69%</text>
+<text x="64" y="644" class="m" font-size="11">Below the diagonal = overconfident. Hollow points: fewer than 20 vote pairs in the bin.</text>
+</svg>

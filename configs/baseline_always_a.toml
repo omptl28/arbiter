@@ -1,0 +1,11 @@
+# Baseline judge: always_a. No model calls, zero cost. The floor an LLM judge must beat.
+name = "baseline-always-a"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+
+[judge]
+kind = "baseline"
+strategy = "always_a"
+seed = 0

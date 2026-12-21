@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+# Downloaded and derived data: rebuild with `arbiter data fetch`
+data/raw/
+data/processed/*.jsonl
+# Results and the judge-call cache (large; back it up, don't commit it)
+store/
+
+# Local tools (Ollama binary); reinstall from the official release
+tools/
+
+# macOS clutter
+.DS_Store
+# Per-judge bias reports: rebuild with `arbiter bias RUN_ID`
+reports/bias_*-v1-*

@@ -1,0 +1,11 @@
+# Baseline judge: random. No model calls, zero cost. The floor an LLM judge must beat.
+name = "baseline-random"
+
+[dataset]
+name = "mtbench_human"
+split = "test"
+
+[judge]
+kind = "baseline"
+strategy = "random"
+seed = 0
